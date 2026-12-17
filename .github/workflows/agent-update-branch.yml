@@ -28,7 +28,7 @@ permissions:
 
 jobs:
   update-branch:
-    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-update-branch.yml@1bf363c74d6c11c1b52972e43d3542ef8729067b
+    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-update-branch.yml@7ca01d788160c33e38c18ee3a45fc426f7700b1f
     with:
       pr: ${{ inputs.pr }}
       review: ${{ inputs.review }}
