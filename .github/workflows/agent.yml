@@ -25,9 +25,8 @@ permissions:
 
 jobs:
   agent:
-    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent.yml@cc60b9e40cde7adeb64b3c04fc7716776aaaf3f6
+    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent.yml@3d9da4f13a5f8451f54f72e0a2a96bc5f6005a1c
     with:
       issue: ${{ inputs.issue }}
       release: ${{ inputs.release }}
-    secrets:
-      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+    secrets: inherit
