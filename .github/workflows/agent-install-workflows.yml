@@ -10,5 +10,5 @@ permissions:
 
 jobs:
   install-workflows:
-    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-install-workflows.yml@f696bd09b93cb41b447a2d39e01ebe35668fcb02
+    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-install-workflows.yml@ec8364adb3b8f3fee30b1dd19478c62706705c5a
     secrets: inherit
