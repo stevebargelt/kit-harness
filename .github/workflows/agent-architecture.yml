@@ -13,5 +13,5 @@ permissions:
 
 jobs:
   architecture:
-    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-architecture.yml@80cb22aedb80a86c84749d6b75ee36e9505839bd
+    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-architecture.yml@319750ce07eca5e556d1d2736c38569a30471634
     secrets: inherit
