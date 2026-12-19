@@ -1,0 +1,20 @@
+name: Agent fix
+
+on:
+  workflow_run:
+    workflows: ['ci']
+    types: [completed]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  id-token: write
+  checks: read
+  statuses: read
+  actions: read
+
+jobs:
+  fix:
+    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-fix.yml@0aa5194a6c72bba67c10ee7665671362c85d60df
+    secrets: inherit
