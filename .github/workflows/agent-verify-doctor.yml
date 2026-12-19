@@ -14,5 +14,5 @@ permissions:
 
 jobs:
   verify-doctor:
-    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-verify-doctor.yml@4ded6544dc51eae4efdf62a3ec34d0764e165142
+    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-verify-doctor.yml@e8acbf57fe1e92c16eb9f0d06fb078ea41480118
     secrets: inherit
