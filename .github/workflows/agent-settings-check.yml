@@ -11,5 +11,5 @@ permissions:
 
 jobs:
   settings-check:
-    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-settings-check.yml@7b1f06ad98ced34032a14f0e331c60e90ac3d29e
+    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-settings-check.yml@0aa5194a6c72bba67c10ee7665671362c85d60df
     secrets: inherit
