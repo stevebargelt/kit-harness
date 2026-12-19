@@ -14,5 +14,5 @@ permissions:
 
 jobs:
   verify-upkeep:
-    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-verify-upkeep.yml@508eb10817936fc2acc8b1003f62263e34cb35f5
+    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-verify-upkeep.yml@b3e3742e90a8d31c15446b706a15ad8facaa14bc
     secrets: inherit
