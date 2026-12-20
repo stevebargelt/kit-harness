@@ -15,5 +15,5 @@ permissions:
 
 jobs:
   docs:
-    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-docs.yml@41942924cc40d9ceb3338bc4acedc41a1d230d17
+    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-docs.yml@fcc7c117992b9a51d2f4ff0f74de15b0014e7a58
     secrets: inherit
