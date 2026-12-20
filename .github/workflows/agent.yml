@@ -25,7 +25,7 @@ permissions:
 
 jobs:
   agent:
-    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent.yml@fcc7c117992b9a51d2f4ff0f74de15b0014e7a58
+    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent.yml@ab09dab1208e0107395af720341669e2d8867a8b
     with:
       issue: ${{ inputs.issue }}
       release: ${{ inputs.release }}
