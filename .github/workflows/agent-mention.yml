@@ -19,5 +19,5 @@ permissions:
 
 jobs:
   mention:
-    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-mention.yml@013120c2ef9b1140752b03865b22115062479314
+    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-mention.yml@1e5d13f96eaf17e0f1dc9768b3ef4917122722c3
     secrets: inherit
