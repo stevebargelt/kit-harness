@@ -4,6 +4,14 @@ on:
   workflow_run:
     workflows: ['ci']
     types: [completed]
+  workflow_dispatch:
+    inputs:
+      sha:
+        type: string
+        required: true
+      status:
+        type: string
+        required: true
 
 permissions:
   contents: write
@@ -16,5 +24,8 @@ permissions:
 
 jobs:
   fix:
-    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-fix.yml@ef68caa08225b331f57c447fdd1bb3a160f1e3ae
+    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-fix.yml@013120c2ef9b1140752b03865b22115062479314
+    with:
+      sha: ${{ inputs.sha }}
+      status: ${{ inputs.status }}
     secrets: inherit

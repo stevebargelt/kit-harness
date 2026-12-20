@@ -15,5 +15,5 @@ permissions:
 
 jobs:
   review:
-    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-review.yml@ef68caa08225b331f57c447fdd1bb3a160f1e3ae
+    uses: stevebargelt/stevieb-kit/.github/workflows/called-agent-review.yml@013120c2ef9b1140752b03865b22115062479314
     secrets: inherit
